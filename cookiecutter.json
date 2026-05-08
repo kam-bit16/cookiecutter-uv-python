@@ -8,5 +8,5 @@
     "license": "MIT",
     "python_requires": ">=3.12",
     "dependencies": "",
-    "dev_dependencies": "pytest,black,mypy"
+    "dev_dependencies": "pytest"
 }
