@@ -8,17 +8,26 @@ authors = [
 license = {text = "{{ cookiecutter.license }}"}
 readme = "README.md"
 requires-python = "{{ cookiecutter.python_requires }}"
-dynamic = ["dependencies", "optional-dependencies"]
+
+dependencies = [
+{%- for dep in cookiecutter.dependencies.split(",") if dep.strip() %}
+    "{{ dep.strip() }}",
+{%- endfor %}
+]
+
+[dependency-groups]
+dev = [
+{%- for dep in cookiecutter.dev_dependencies.split(",") if dep.strip() %}
+    "{{ dep.strip() }}",
+{%- endfor %}
+]
 
 [build-system]
 requires = ["setuptools>=64", "wheel"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools.dynamic]
-dependencies = {file = ["requirements.txt"]}
-
-[tool.setuptools.dynamic.optional-dependencies]
-dev = {file = ["requirements-dev.txt"]}
+[tool.uv]
+package = true
 
 [tool.commitizen]
 name = "cz_conventional_commits"
