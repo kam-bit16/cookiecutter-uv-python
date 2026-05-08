@@ -1,0 +1,12 @@
+{
+    "project_name": "My Python Project",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
+    "version": "0.1.0",
+    "description": "A short description of the project",
+    "author_name": "Your Name",
+    "author_email": "Your@email.com",
+    "license": "MIT",
+    "python_requires": ">=3.12",
+    "dependencies": "",
+    "dev_dependencies": "pytest,black,mypy"
+}
