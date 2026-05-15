@@ -7,8 +7,6 @@ project_slug/
 ├─ CHANGELOG.md  
 ├─ README.md  
 ├─ pyproject.toml  
-├─ requirements.txt  
-├─ requirements-dev.txt  
 ├─ src/  
 │  ├─ project_slug/  
 │  │  ├─ __init__.py  
@@ -23,5 +21,5 @@ To use, install `cookiecutter` using your preferred installer. Then, if
 you cloned this repository, run
 `cookiecutter path\to\cookiecutter-python` or, you may tell
 `cookiecutter` to use this GitHub repository with
-`cookiecutter gh:kam-bit16/cookiecutter-python`. This commands can be
+`cookiecutter gh:kam-bit16/cookiecutter-uv-python`. This commands can be
 done programmatically in Python as well!
